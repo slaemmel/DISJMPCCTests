@@ -1,0 +1,5 @@
+OurEx7:
+Optimal value: -1.000000E+4
+Time needed:         0.00 ms
+    10000.00        0.00
+MaxVio:   0.00000000

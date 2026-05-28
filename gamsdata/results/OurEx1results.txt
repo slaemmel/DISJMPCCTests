@@ -1,0 +1,5 @@
+OurEx1:
+Optimal value: -9.999000E+3
+Time needed:        31.00 ms
+    10000.00        0.00        0.00        0.00
+MaxVio:   0.00000000
