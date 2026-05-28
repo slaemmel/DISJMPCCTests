@@ -1,0 +1,5 @@
+Bard1:
+Optimal value:        17.00
+Time needed:        16.00 ms
+        1.00        0.00        3.50        0.00        0.00
+MaxVio:         0.00

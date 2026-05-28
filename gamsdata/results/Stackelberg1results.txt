@@ -1,0 +1,5 @@
+Stackelberg1:
+Optimal value: -3.266667E+3
+Time needed:        15.00 ms
+       93.33       26.67        0.00
+MaxVio:   0.00000000

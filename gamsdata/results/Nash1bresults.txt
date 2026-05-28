@@ -1,0 +1,5 @@
+Nash1b:
+Optimal value:   0.00000000
+Time needed:        46.00 ms
+        9.00        6.00        9.00        6.00        0.00        1.00
+MaxVio:   0.00000000

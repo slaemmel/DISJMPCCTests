@@ -1,0 +1,5 @@
+Scholtes2:
+Optimal value:  15.00000000
+Time needed:        16.00 ms
+        0.00        2.00        0.00
+MaxVio:   0.00000000
