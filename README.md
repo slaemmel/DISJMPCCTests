@@ -17,7 +17,7 @@ To cite the content, please refer to the paper as well:
   title =         {{Solving mathematical programs with complementarity constraints by disjunctive regularizations}},
   year =          {2026},
   pages =         {1-30}
-  doi =           {},
+  doi =           {https://arxiv.org/abs/2605.29757},
   note =          {preprint},
 } 
 ```
