@@ -11,15 +11,15 @@ The MPCC described in Our Ex.7 was originally published in [[2]](#1).
 
 To cite the content, please refer to the paper as well:
 ```
-@article{laemmel:2026disj,
-  author =        {Lämmel, Sebastian and Shikhman, Vladimir },
-  publisher =     {},
-  title =         {{Solving mathematical programs with complementarity constraints by disjunctive regularizations}},
-  year =          {2026},
-  pages =         {1-30}
-  doi =           {https://arxiv.org/abs/2605.29757},
-  note =          {preprint},
-} 
+@misc{lämmel2026solvingmathematicalprogramscomplementarity,
+      title={Solving mathematical programs with complementarity constraints by disjunctive regularizations}, 
+      author={Sebastian Lämmel and Vladimir Shikhman},
+      year={2026},
+      eprint={2605.29757},
+      archivePrefix={arXiv},
+      primaryClass={math.OC},
+      url={https://arxiv.org/abs/2605.29757}, 
+}
 ```
 
 ## References
