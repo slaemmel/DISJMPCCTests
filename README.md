@@ -8,9 +8,7 @@ Noteworthy, Our Ex.3 coincides with kth1 from the MacMPEC database, except for t
 The MPCC described in Our Ex.7 was originally published in [[2]](#1).
 
  
-
-
-To cite the content, please refer to the paper as well:
+To cite or use the content, please refer to the paper as well:
 ```
 @misc{lämmel2026solvingmathematicalprogramscomplementarity,
       title={Solving mathematical programs with complementarity constraints by disjunctive regularizations}, 
