@@ -1,11 +1,12 @@
 # Disjunctive MPCC solver
 Implementation of the numerical tests done in "Solving mathematical programs with complementarity constraints by disjunctive regularizations" (Lämmel and Shikhman, 2026)
 
-The implementation of the MPCC instances "Our Ex.1"-"Our Ex.7" is based on the aforementioned paper, while the remaining instances are based on 
+The implementation of the MPCC instances "Our Ex.1"-"Our Ex.7" is based on the aforementioned paper, while the remaining instances as well as their stated solutions are based on 
 [[1]](#1).
 
 Noteworthy, Our Ex.3 coincides with kth1 from the MacMPEC database, except for the starting point.
 The MPCC described in Our Ex.7 was originally published in [[2]](#1).
+
  
 
 
