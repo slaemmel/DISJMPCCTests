@@ -1,5 +1,0 @@
-Ralph1:
-Optimal value:   0.00000000
-Time needed:         0.00 ms
-        0.00        0.00
-MaxVio:   0.00000000

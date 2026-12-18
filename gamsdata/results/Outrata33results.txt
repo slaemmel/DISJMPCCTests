@@ -1,5 +1,0 @@
-Outrata33:
-Optimal value:   8.00000000
-Time needed:        16.00 ms
-        3.00        0.00        0.00        0.00        0.00
-MaxVio:   0.00000000

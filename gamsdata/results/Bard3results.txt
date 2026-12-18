@@ -1,5 +1,0 @@
-Bard3:
-Optimal value: -12.67871094
-Time needed:        47.00 ms
-        0.00        2.00        1.88        0.91        0.00        1.25
-MaxVio:   0.00000000

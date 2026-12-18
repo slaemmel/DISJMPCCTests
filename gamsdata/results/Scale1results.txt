@@ -1,5 +1,0 @@
-Scale1:
-Optimal value:   1.00000000
-Time needed:        31.00 ms
-        0.01        0.00
-MaxVio:   0.00000000

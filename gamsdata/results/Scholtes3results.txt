@@ -1,5 +1,0 @@
-Scholtes3:
-Optimal value:   0.50000000
-Time needed:        30.00 ms
-        1.00        0.00
-MaxVio:   0.00000000
